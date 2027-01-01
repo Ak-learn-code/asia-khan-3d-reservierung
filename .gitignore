@@ -1,0 +1,15 @@
+*.sqlite*
+*.db*
+.env*
+*.log
+node_modules/
+asia-khan-mobile/
+refs/
+*.zip
+*.tar
+*.png
+*.blend*
+public/restaurant.glb
+AsiaKhan-Mobile.html
+github-export/
+.DS_Store

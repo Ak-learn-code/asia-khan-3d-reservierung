@@ -1,0 +1,974 @@
+{
+  "outline": [
+    [
+      154,
+      39
+    ],
+    [
+      181,
+      39
+    ],
+    [
+      181,
+      71
+    ],
+    [
+      334,
+      71
+    ],
+    [
+      334,
+      100
+    ],
+    [
+      338,
+      100
+    ],
+    [
+      338,
+      3
+    ],
+    [
+      453,
+      3
+    ],
+    [
+      453,
+      28
+    ],
+    [
+      558,
+      28
+    ],
+    [
+      558,
+      66
+    ],
+    [
+      598,
+      66
+    ],
+    [
+      598,
+      218
+    ],
+    [
+      393,
+      218
+    ],
+    [
+      393,
+      426
+    ],
+    [
+      154,
+      426
+    ]
+  ],
+  "wallHeight": 21,
+  "scale": 0.076,
+  "tables": [
+    {
+      "id": "A01",
+      "name": "Tisch A01",
+      "area": "Westseite",
+      "x": 167,
+      "y": 132,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A02",
+      "name": "Tisch A02",
+      "area": "Westseite",
+      "x": 167,
+      "y": 160,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A03",
+      "name": "Tisch A03",
+      "area": "Westseite",
+      "x": 167,
+      "y": 189,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A04",
+      "name": "Tisch A04",
+      "area": "Westseite",
+      "x": 167,
+      "y": 219,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A05",
+      "name": "Tisch A05",
+      "area": "Westseite",
+      "x": 167,
+      "y": 251,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A06",
+      "name": "Tisch A06",
+      "area": "Westseite",
+      "x": 167,
+      "y": 282,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A07",
+      "name": "Tisch A07",
+      "area": "Westseite",
+      "x": 167,
+      "y": 314,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A08",
+      "name": "Tisch A08",
+      "area": "Westseite",
+      "x": 167,
+      "y": 346,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A09",
+      "name": "Tisch A09",
+      "area": "Westseite",
+      "x": 167,
+      "y": 377,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "A10",
+      "name": "Tisch A10",
+      "area": "Westseite",
+      "x": 167,
+      "y": 409,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B01",
+      "name": "Tisch B01",
+      "area": "Westseite",
+      "x": 198,
+      "y": 177,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B02",
+      "name": "Tisch B02",
+      "area": "Westseite",
+      "x": 198,
+      "y": 212,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B03",
+      "name": "Tisch B03",
+      "area": "Westseite",
+      "x": 198,
+      "y": 247,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B04",
+      "name": "Tisch B04",
+      "area": "Westseite",
+      "x": 198,
+      "y": 282,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B05",
+      "name": "Tisch B05",
+      "area": "Westseite",
+      "x": 198,
+      "y": 317,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B06",
+      "name": "Tisch B06",
+      "area": "Südseite",
+      "x": 198,
+      "y": 355,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B07",
+      "name": "Tisch B07",
+      "area": "Südseite",
+      "x": 240,
+      "y": 355,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B08",
+      "name": "Tisch B08",
+      "area": "Südseite",
+      "x": 279,
+      "y": 355,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "B09",
+      "name": "Tisch B09",
+      "area": "Südseite",
+      "x": 317,
+      "y": 355,
+      "w": 14,
+      "h": 14,
+      "n": 8,
+      "r": 0,
+      "round": true,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "C01",
+      "name": "Tisch C01",
+      "area": "Tribüne",
+      "x": 231,
+      "y": 202,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C02"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C02",
+      "name": "Tisch C02",
+      "area": "Tribüne",
+      "x": 257,
+      "y": 202,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C01"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C03",
+      "name": "Tisch C03",
+      "area": "Tribüne",
+      "x": 284,
+      "y": 202,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C04"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C04",
+      "name": "Tisch C04",
+      "area": "Tribüne",
+      "x": 311,
+      "y": 202,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C03",
+        "C05"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C05",
+      "name": "Tisch C05",
+      "area": "Tribüne",
+      "x": 335,
+      "y": 202,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C04"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C06",
+      "name": "Tisch C06",
+      "area": "Tribüne",
+      "x": 231,
+      "y": 231,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C07"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C07",
+      "name": "Tisch C07",
+      "area": "Tribüne",
+      "x": 257,
+      "y": 231,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C06"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C08",
+      "name": "Tisch C08",
+      "area": "Tribüne",
+      "x": 284,
+      "y": 231,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C09"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C09",
+      "name": "Tisch C09",
+      "area": "Tribüne",
+      "x": 311,
+      "y": 231,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C08",
+        "C10"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C10",
+      "name": "Tisch C10",
+      "area": "Tribüne",
+      "x": 335,
+      "y": 231,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C09"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C11",
+      "name": "Tisch C11",
+      "area": "Tribüne",
+      "x": 231,
+      "y": 259,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C12"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C12",
+      "name": "Tisch C12",
+      "area": "Tribüne",
+      "x": 257,
+      "y": 259,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C11"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C13",
+      "name": "Tisch C13",
+      "area": "Tribüne",
+      "x": 284,
+      "y": 259,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [],
+      "raised": true
+    },
+    {
+      "id": "C14",
+      "name": "Tisch C14",
+      "area": "Tribüne",
+      "x": 231,
+      "y": 291,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C15"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C15",
+      "name": "Tisch C15",
+      "area": "Tribüne",
+      "x": 257,
+      "y": 291,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C14"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C16",
+      "name": "Tisch C16",
+      "area": "Tribüne",
+      "x": 284,
+      "y": 291,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C17"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C17",
+      "name": "Tisch C17",
+      "area": "Tribüne",
+      "x": 311,
+      "y": 291,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C16",
+        "C18"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C18",
+      "name": "Tisch C18",
+      "area": "Tribüne",
+      "x": 335,
+      "y": 291,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C17"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C19",
+      "name": "Tisch C19",
+      "area": "Tribüne",
+      "x": 231,
+      "y": 321,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C20"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C20",
+      "name": "Tisch C20",
+      "area": "Tribüne",
+      "x": 257,
+      "y": 321,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C19"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C21",
+      "name": "Tisch C21",
+      "area": "Tribüne",
+      "x": 284,
+      "y": 321,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C22"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C22",
+      "name": "Tisch C22",
+      "area": "Tribüne",
+      "x": 311,
+      "y": 321,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C21",
+        "C23"
+      ],
+      "raised": true
+    },
+    {
+      "id": "C23",
+      "name": "Tisch C23",
+      "area": "Tribüne",
+      "x": 335,
+      "y": 321,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "C22"
+      ],
+      "raised": true
+    },
+    {
+      "id": "D01",
+      "name": "Tisch D01",
+      "area": "Südseite",
+      "x": 235,
+      "y": 379,
+      "w": 79,
+      "h": 8,
+      "n": 16,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "D02",
+      "name": "Tisch D02",
+      "area": "Südseite",
+      "x": 298,
+      "y": 378,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "D03"
+      ]
+    },
+    {
+      "id": "D03",
+      "name": "Tisch D03",
+      "area": "Südseite",
+      "x": 326,
+      "y": 378,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "D02"
+      ]
+    },
+    {
+      "id": "D04",
+      "name": "Tisch D04",
+      "area": "Südseite",
+      "x": 205,
+      "y": 409,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "D05"
+      ]
+    },
+    {
+      "id": "D05",
+      "name": "Tisch D05",
+      "area": "Südseite",
+      "x": 233,
+      "y": 409,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": [
+        "D04"
+      ]
+    },
+    {
+      "id": "D06",
+      "name": "Tisch D06",
+      "area": "Südseite",
+      "x": 295,
+      "y": 409,
+      "w": 79,
+      "h": 8,
+      "n": 16,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "E01",
+      "name": "Tisch E01",
+      "area": "Nordsaal",
+      "x": 361,
+      "y": 20,
+      "w": 16,
+      "h": 8,
+      "n": 4,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "E02",
+      "name": "Tisch E02",
+      "area": "Nordsaal",
+      "x": 361,
+      "y": 52,
+      "w": 39,
+      "h": 8,
+      "n": 8,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "E03",
+      "name": "Tisch E03",
+      "area": "Nordsaal",
+      "x": 361,
+      "y": 84,
+      "w": 16,
+      "h": 8,
+      "n": 4,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "E04",
+      "name": "Tisch E04",
+      "area": "Nordsaal",
+      "x": 428,
+      "y": 52,
+      "w": 80,
+      "h": 8,
+      "n": 16,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "F01",
+      "name": "Tisch F01",
+      "area": "Kleiner Saal am Eingang",
+      "x": 505,
+      "y": 47,
+      "w": 80,
+      "h": 8,
+      "n": 16,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "F02",
+      "name": "Tisch F02",
+      "area": "Eingang",
+      "x": 505,
+      "y": 199,
+      "w": 80,
+      "h": 8,
+      "n": 16,
+      "r": 0,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "G01",
+      "name": "Tisch G01",
+      "area": "Ostseite neben der Tribüne",
+      "x": 360,
+      "y": 204,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "G02",
+      "name": "Tisch G02",
+      "area": "Ostseite neben der Tribüne",
+      "x": 360,
+      "y": 235,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "G03",
+      "name": "Tisch G03",
+      "area": "Ostseite neben der Tribüne",
+      "x": 360,
+      "y": 286,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    },
+    {
+      "id": "G04",
+      "name": "Tisch G04",
+      "area": "Ostseite neben der Tribüne",
+      "x": 360,
+      "y": 319,
+      "w": 16,
+      "h": 7,
+      "n": 4,
+      "r": 90,
+      "round": false,
+      "active": true,
+      "neighbors": []
+    }
+  ],
+  "stageHeight": 7.894736842105263,
+  "spacing": 1.18,
+  "hours": {
+    "regular": "11:30-15:00,17:30-22:30",
+    "continuous": "11:30-22:30",
+    "closed": [
+      2
+    ],
+    "duration": 120,
+    "step": 30
+  }
+}
